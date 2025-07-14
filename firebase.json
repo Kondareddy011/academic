@@ -1,0 +1,42 @@
+{
+  "emulators": {
+    "dataconnect": {
+      "dataDir": "dataconnect/.dataconnect/pgliteData"
+    }
+  },
+  "dataconnect": {
+    "source": "dataconnect"
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "acdamic-52543",
+          "appId": "1:447257991013:android:2a78c247f171aef518738c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "acdamic-52543",
+          "configurations": {
+            "android": "1:447257991013:android:2a78c247f171aef518738c",
+            "ios": "1:447257991013:ios:2c9afd2d775401e618738c",
+            "macos": "1:447257991013:ios:2c9afd2d775401e618738c",
+            "web": "1:447257991013:web:159edf267a657bd218738c",
+            "windows": "1:447257991013:web:13530902895a23eb18738c"
+          }
+        }
+      }
+    }
+  }
+}
