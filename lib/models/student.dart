@@ -13,10 +13,10 @@ class Student {
 
   factory Student.fromJson(Map<String, dynamic> json) {
     return Student(
-      name: json['name'],
-      rollNumber: json['rollNumber'],
-      parentMobile: json['parentMobile'],
-      studentMobile: json['studentMobile'],
+      name: json['name'] ?? '',
+      rollNumber: json['rollNumber'] ?? '',
+      parentMobile: json['parentMobile'] ?? '',
+      studentMobile: json['studentMobile'] ?? '',
     );
   }
 }
